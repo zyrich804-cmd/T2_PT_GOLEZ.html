@@ -242,9 +242,6 @@ footer p {
     <div class="family-grid">
 
         <!-- MOTHER -->
-        <article class="person-card">
-            <img src="images/mother.jpg"
-                 alt="Photograph of the mother">
 
             <div class="person-info">
                 <h3>Mother</h3>
@@ -255,10 +252,7 @@ footer p {
         </article>
 
         <!-- FATHER -->
-        <article class="person-card">
-            <img src="images/father.jpg"
-                 alt="Photograph of the father">
-
+        
             <div class="person-info">
                 <h3>Father</h3>
                 <p class="role">Parent</p>
@@ -268,10 +262,7 @@ footer p {
         </article>
 
         <!-- BROTHER -->
-        <article class="person-card">
-            <img src="images/brother.jpg"
-                 alt="Photograph of the brother">
-
+      
             <div class="person-info">
                 <h3>Brother</h3>
                 <p class="role">Sibling</p>
@@ -281,10 +272,7 @@ footer p {
         </article>
 
         <!-- DAUGHTER -->
-        <article class="person-card">
-            <img src="images/daughter.jpg"
-                 alt="Photograph of the daughter">
-
+       
             <div class="person-info">
                 <h3>Daughter</h3>
                 <p class="role">Family Member</p>
