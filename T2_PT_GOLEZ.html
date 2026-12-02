@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Family | Home</title>
+
+<style>
+* { box-sizing: border-box; }
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f2eb;
+    color: #303a34;
+    line-height: 1.6;
+}
+
+header {
+    background: #526b5d;
+    color: white;
+    text-align: center;
+    padding: 38px 18px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+}
+
+nav {
+    background: #34483d;
+    padding: 13px 8px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 10px;
+}
+
+nav a:hover {
+    color: #f2d6a2;
+}
+
+.hero {
+    text-align: center;
+    padding: 48px 18px;
+    background: linear-gradient(135deg, #e8ddce, #d5e0d5);
+}
+
+.hero h2 {
+    color: #34483d;
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: auto;
+}
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 26px 18px;
+}
+
+section {
+    margin-bottom: 36px;
+    scroll-margin-top: 70px;
+}
+
+h2 {
+    color: #526b5d;
+    font-family: Georgia, serif;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #d6cbbb;
+    margin: 30px 0;
+}
+
+/* FAMILY MEMBER CARDS */
+
+.family-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.person-card {
+    background: white;
+    border: 1px solid #e1d8ca;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(40, 55, 45, 0.08);
+    text-align: center;
+}
+
+.person-card img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.person-info {
+    padding: 15px;
+}
+
+.person-info h3 {
+    color: #34483d;
+    margin: 2px 0 5px;
+}
+
+.role {
+    color: #78877c;
+    font-size: .9rem;
+    font-weight: bold;
+    margin: 0 0 10px;
+}
+
+/* VALUES AND EVENTS */
+
+.values-box,
+.event-box {
+    background: white;
+    padding: 18px 22px;
+    border-radius: 12px;
+    border-left: 5px solid #78917e;
+    margin: 15px 0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #526b5d;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+    .family-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav a {
+        margin: 5px 7px;
+        font-size: .9rem;
+    }
+
+    .family-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .person-card img {
+        height: 340px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="top">
+    <h1>Our Family</h1>
+    <p>A little place for the people who mean the most</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#overview">Home</a>
+    <a href="#members">Family Members</a>
+    <a href="#values">Our Values</a>
+    <a href="#events">Family Events</a>
+</nav>
+
+<!-- WELCOME BANNER -->
+<div class="hero">
+    <h2>Welcome to Our Family Website!</h2>
+    <p>
+        Family is where love, support, and memories begin.
+        This page introduces our family members and celebrates
+        the moments and values that bring us together.
+    </p>
+</div>
+
+<main>
+
+<!-- FAMILY OVERVIEW -->
+<section id="overview">
+    <h2>Our Family Story</h2>
+    <p>
+        Our family is made up of people with different
+        personalities, interests, and experiences. We support
+        one another, learn from one another, and share special
+        moments together. This website is a simple way to
+        introduce each family member and appreciate the bond
+        we share.
+    </p>
+</section>
+
+<hr>
+
+<!-- FAMILY MEMBERS -->
+<section id="members">
+    <h2>Meet Our Family Members</h2>
+    <p>
+        Get to know the four members of our family.
+        Each person has an important place in our home.
+    </p>
+
+    <div class="family-grid">
+
+        <!-- MOTHER -->
+        <article class="person-card">
+            <img src="images/mother.jpg"
+                 alt="Photograph of the mother">
+
+            <div class="person-info">
+                <h3>Mother</h3>
+                <p class="role">Parent</p>
+                <p>
+                    My mother is a very courageous and hardworking woman, she always does her best to support our dreams and does whats best for us. Even though we may  argue a lot and dont agree with eachother from time to time, her love still stays the same.                </p>
+            </div>
+        </article>
+
+        <!-- FATHER -->
+        <article class="person-card">
+            <img src="images/father.jpg"
+                 alt="Photograph of the father">
+
+            <div class="person-info">
+                <h3>Father</h3>
+                <p class="role">Parent</p>
+                <p>
+                    My father is a busy man, but despite his busyness he always makes time for our trips and sends us a lot of things to take care of ourselves. He does everthing to see us and spend time with us even if its just a fleeting memory.                </p>
+            </div>
+        </article>
+
+        <!-- BROTHER -->
+        <article class="person-card">
+            <img src="images/brother.jpg"
+                 alt="Photograph of the brother">
+
+            <div class="person-info">
+                <h3>Brother</h3>
+                <p class="role">Sibling</p>
+                <p>
+                    My brother is a creative and down-to-earth person, he loves drawing and writing just as much as i do and was the one who guided me through a lot of different things. He's someone i look up to and the someone who got me into writing and drawing in the first place, i couldnt be more grateful to have a brother like him.               </p>
+            </div>
+        </article>
+
+        <!-- DAUGHTER -->
+        <article class="person-card">
+            <img src="images/daughter.jpg"
+                 alt="Photograph of the daughter">
+
+            <div class="person-info">
+                <h3>Daughter</h3>
+                <p class="role">Family Member</p>
+                <p>
+                    Im the daughter of this lovely and close family, im a bit of a troublesome child to these calm and mature individuals... Ill always be blessed to have a family that supports my dreams and guides me to better pathways and better decisions, i love to write and express my emotions through drawing.                 </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<hr>
+
+<!-- FAMILY VALUES -->
+<section id="values">
+    <h2>Our Family Values</h2>
+
+    <p>
+        These values help guide our family and remind us
+        how to treat one another.
+    </p>
+
+    <div class="values-box">
+
+        <h3>Values We Share</h3>
+
+        <ul>
+            <li>Love and care for one another</li>
+            <li>Respect and understanding</li>
+            <li>Honesty and trust</li>
+            <li>Cooperation and responsibility</li>
+            <li>Patience and forgiveness</li>
+        </ul>
+
+        <h3>What We Try to Do Together</h3>
+
+        <ol>
+            <li>Spend meaningful time together.</li>
+            <li>Help each other when someone needs support.</li>
+            <li>Celebrate important moments as a family.</li>
+        </ol>
+
+    </div>
+</section>
+
+<hr>
+
+<!-- FAMILY EVENTS -->
+<section id="events">
+    <h2>Family Events and Traditions</h2>
+
+    <p>
+        We spend our holidays, birthdays, and even small events together.    </p>
+
+    <div class="event-box">
+        <h3>Birthday Celebrations</h3>
+        <p>
+            We mostly spend our birthdays with as much of the family that we can muster since we're all extremely busy but we still try our best to spend a member of the family's birthday with wonderful memories.       </p>
+    </div>
+
+    <div class="event-box">
+        <h3>Family Gatherings</h3>
+        <p>
+            We meet up and take trips around the country, spending a lot of time together and creating lovely memories.        </p>
+    </div>
+
+    <div class="event-box">
+        <h3>Trips and Outings</h3>
+        <p>
+            We mostly travel around well-known places that are always either the city or the forests and embrace each part of the trip.        </p>
+    </div>
+</section>
+
+<hr>
+
+<!-- CLOSING MESSAGE -->
+<section>
+    <h2>A Family to Be Thankful For</h2>
+
+    <p>
+        No family is exactly alike. What matters most is
+        the care, respect, and memories shared with one
+        another. We are grateful for the moments that
+        make our family unique.
+    </p>
+
+    <p>
+        <a href="#top">Back to the top ↑</a>
+    </p>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p><strong>Our Family</strong></p>
+    <p>Made with love and appreciation.</p>
+    <p>Family Web Page Project | 2026</p>
+</footer>
+
+</body>
+</html>
